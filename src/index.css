@@ -1,0 +1,9 @@
+/* src/index.css */
+body {
+  margin: 0;
+  background-color: #000;
+  color: white;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  padding-top: 3rem;
+}

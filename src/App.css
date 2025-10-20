@@ -1,0 +1,112 @@
+/* src/App.css */
+
+/* 1️⃣ Import PP Neue Montreal fonts */
+@font-face {
+  font-family: "PP Neue Montreal";
+  src: url("./fonts/PPNeueMontreal-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PP Neue Montreal";
+  src: url("./fonts/PPNeueMontreal-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* src/App.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #000;
+  color: #b49445;
+  font-family: "PP Neue Montreal", "Times New Roman", serif;
+}
+
+.landing {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  flex: none;
+}
+
+/* Signature (top center) */
+.mekunye-logo {
+  position: absolute;
+  top: 0.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(50px, 8vw, 110px);
+  height: auto;
+}
+
+
+/* Horse image */
+.horse {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(180px, 35vw, 360px);
+  height: auto;
+}
+
+/* Main SVG logo */
+.main-logo {
+  position: absolute;
+  bottom: 6%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(99.8vw);
+  height: auto;
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+
+/* Footnote SVG */
+.footnote-svg {
+  position: absolute;
+  bottom: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(99.8vw); /* same responsive width as vvd-main */
+  height: auto;
+  opacity: 0.9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .horse {
+    top: 42%;
+  }
+
+  .main-logo {
+    bottom: 2%;
+  }
+
+  .footnote {
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .footnote.left,
+  .footnote.center,
+  .footnote.right {
+    position: static;
+    margin-bottom: 6px;
+  }
+
+  .landing {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+}
+
